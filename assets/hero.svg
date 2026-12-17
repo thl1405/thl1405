@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+  <title id="t">Hi, I'm Trần Hữu Lộc — AI Student</title>
+  <desc id="d">Hero banner for Trần Hữu Lộc (thl1405), AI Student at HCMUTE, featuring an animated neural network &amp; AI orbit visualization.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#8B5CF6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.55"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: Consolas, Menlo, Monaco, monospace; }
+      @keyframes pulseNode {
+        0%, 100% { opacity: 0.75; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.18); }
+      }
+      @keyframes orbitSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes orbitSpinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      .spin1 { transform-origin: 930px 220px; animation: orbitSpin 26s linear infinite; }
+      .spin2 { transform-origin: 930px 220px; animation: orbitSpinRev 38s linear infinite; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulseNode 3.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="1" y="1" width="1198" height="438" rx="20" fill="url(#bgGrad)" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="438" rx="20" fill="url(#dotGrid)" opacity="0.5"/>
+
+  <!-- Soft Glow Behind Visual -->
+  <circle cx="930" cy="220" r="195" fill="url(#glowGrad)"/>
+
+  <!-- Left Content -->
+  <!-- Status Pill -->
+  <rect x="64" y="64" width="236" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <circle cx="84" cy="80" r="4.5" fill="#22C55E"/>
+  <text class="mono" x="98" y="84.5" font-size="12.5" font-weight="600" fill="#1D4ED8">AI Student @ HCMUTE</text>
+
+  <!-- Name & Greeting -->
+  <text class="sans" x="64" y="152" font-size="44" font-weight="800" fill="#0F172A" letter-spacing="-0.8">Hi, I'm Trần Hữu Lộc</text>
+  <rect x="64" y="170" width="96" height="4.5" rx="2.25" fill="url(#accentGrad)"/>
+
+  <!-- Tagline -->
+  <text class="sans" x="64" y="218" font-size="21" font-weight="600" fill="#334155">Exploring Machine Learning, Reinforcement Learning &amp; AI Agents</text>
+  <text class="sans" x="64" y="252" font-size="16" fill="#64748B">Building practical Python simulations, experimenting with agentic LLM workflows,</text>
+  <text class="sans" x="64" y="276" font-size="16" fill="#64748B">and benchmarking cloud data pipelines on AWS.</text>
+
+  <!-- Skill Pills -->
+  <g transform="translate(64, 318)">
+    <rect x="0" y="0" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="42" y="20.5" text-anchor="middle" font-size="13" font-weight="600" fill="#1E293B">Python</text>
+
+    <rect x="96" y="0" width="114" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="153" y="20.5" text-anchor="middle" font-size="13" font-weight="600" fill="#1E293B">Q-Learning</text>
+
+    <rect x="222" y="0" width="104" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="274" y="20.5" text-anchor="middle" font-size="13" font-weight="600" fill="#1E293B">AI Agents</text>
+
+    <rect x="338" y="0" width="96" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="386" y="20.5" text-anchor="middle" font-size="13" font-weight="600" fill="#1E293B">A* / BFS</text>
+
+    <rect x="446" y="0" width="112" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="502" y="20.5" text-anchor="middle" font-size="13" font-weight="600" fill="#1E293B">AWS Cloud</text>
+  </g>
+
+  <!-- Location / Handle -->
+  <text class="mono" x="64" y="388" font-size="12.5" fill="#94A3B8">github.com/thl1405  •  Ho Chi Minh City, Vietnam</text>
+
+  <!-- Right Side: Animated Neural / Orbit Visualization -->
+  <!-- Outer Orbit Rings -->
+  <circle cx="930" cy="220" r="150" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="6 6"/>
+  <circle cx="930" cy="220" r="102" fill="none" stroke="#93C5FD" stroke-width="1.2" stroke-dasharray="4 5"/>
+  <circle cx="930" cy="220" r="54" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+
+  <!-- Center AI Core -->
+  <text class="mono" x="930" y="216" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">AI</text>
+  <text class="mono" x="930" y="234" text-anchor="middle" font-size="10.5" font-weight="600" fill="#64748B">thl1405</text>
+
+  <!-- Neural Connections -->
+  <g stroke="#94A3B8" stroke-width="1.2" opacity="0.55">
+    <line x1="930" y1="70" x2="1060" y2="145"/>
+    <line x1="1060" y1="145" x2="1060" y2="295"/>
+    <line x1="1060" y1="295" x2="930" y2="370"/>
+    <line x1="930" y1="370" x2="800" y2="295"/>
+    <line x1="800" y1="295" x2="800" y2="145"/>
+    <line x1="800" y1="145" x2="930" y2="70"/>
+    <line x1="930" y1="166" x2="930" y2="70"/>
+    <line x1="976" y1="193" x2="1060" y2="145"/>
+    <line x1="976" y1="247" x2="1060" y2="295"/>
+    <line x1="930" y1="274" x2="930" y2="370"/>
+    <line x1="884" y1="247" x2="800" y2="295"/>
+    <line x1="884" y1="193" x2="800" y2="145"/>
+  </g>
+
+  <!-- Orbiting Nodes (Outer) -->
+  <g class="spin1">
+    <circle cx="930" cy="70" r="8" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="1060" cy="295" r="8" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="800" cy="295" r="7" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+
+  <!-- Orbiting Nodes (Inner) -->
+  <g class="spin2">
+    <circle cx="1032" cy="220" r="6" fill="#10B981" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="828" cy="220" r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+
+  <!-- Floating Tech Labels -->
+  <g class="pulse">
+    <rect x="892" y="44" width="76" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="930" y="60" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">RL / A*</text>
+  </g>
+  <g>
+    <rect x="1032" y="128" width="84" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="1074" y="144" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Agents</text>
+  </g>
+  <g>
+    <rect x="742" y="128" width="84" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="784" y="144" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Python</text>
+  </g>
+  <g>
+    <rect x="892" y="372" width="76" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text class="mono" x="930" y="388" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">AWS S3</text>
+  </g>
+</svg>
