@@ -25,7 +25,7 @@ Artificial Intelligence student at **Ho Chi Minh City University of Technology a
   </a>
 </p>
 
-[**A-search-Q-Learning-Algorithm**](https://github.com/thl1405/A-search-Q-Learning-Algorithm) combines tabular **Q-Learning** with **A* / BFS pathfinding** in a real-time Pygame maze environment where a sheep agent learns optimal evasion policies against a pursuing wolf.
+[**A-search-Q-Learning-Algorithm**](https://github.com/thl1405/A-search-Q-Learning-Algorithm) combines tabular **Q-Learning** with **A\* / BFS pathfinding** in a real-time Pygame maze environment where a sheep agent learns optimal evasion policies against a pursuing wolf.
 
 ```bash
 git clone https://github.com/thl1405/A-search-Q-Learning-Algorithm.git
